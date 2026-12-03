@@ -47,7 +47,7 @@ enyo.kind({
 					]}
 				]},
 				{kind: "InputBox", components: [
-					{kind: "PasswordInput", hint: "Password", value: "", name: "txtPassword", tabIndex: "0", spellcheck: false,
+					{kind: "PasswordInput", revealable: true, hint: "Password", value: "", name: "txtPassword", tabIndex: "0", spellcheck: false,
 						className: "enyo-first babelfish", flex: 1, autocorrect: false, autoCapitalize: "lowercase", components: [
 						{content: "Password"}
 					]}

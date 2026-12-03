@@ -46,7 +46,7 @@ AccountSetupAssistant.prototype.setup = function () {
 	this.controller.setupWidget("txtName", { modelProperty: "name", hintText: $L("Display Name"), textCase: Mojo.Widget.steModeLowerCase }, this.account);
 	this.controller.setupWidget("txtURL", { modelProperty: "url", hintText: $L("URL"), textCase: Mojo.Widget.steModeLowerCase, disabledProperty: "urlDisabled" }, this.account);
 	this.controller.setupWidget("txtUser", { modelProperty: "user", hintText: $L("Username"), textCase: Mojo.Widget.steModeLowerCase}, this.account.credentials);
-	this.controller.setupWidget("txtPass", { modelProperty: "password", hintText: $L("Password"), textCase: Mojo.Widget.steModeLowerCase}, this.account.credentials);
+	this.controller.setupWidget("txtPass", { modelProperty: "password", hintText: $L("Password"), textCase: Mojo.Widget.steModeLowerCase, revealable: true}, this.account.credentials);
 
 	this.btnSaveModel = { buttonClass: 'primary', label: $L("Check Credentials"), disabled: false};
 	this.controller.setupWidget("btnSave", {type: Mojo.Widget.activityButton}, this.btnSaveModel);
